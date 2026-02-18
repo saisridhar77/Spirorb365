@@ -1,0 +1,265 @@
+[
+    {
+        "label": "mujoco",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "mujoco",
+        "description": "mujoco",
+        "detail": "mujoco",
+        "documentation": {}
+    },
+    {
+        "label": "mujoco.viewer",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "mujoco.viewer",
+        "description": "mujoco.viewer",
+        "detail": "mujoco.viewer",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "gymnasium",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "gymnasium",
+        "description": "gymnasium",
+        "detail": "gymnasium",
+        "documentation": {}
+    },
+    {
+        "label": "PPO",
+        "importPath": "stable_baselines3",
+        "description": "stable_baselines3",
+        "isExtraImport": true,
+        "detail": "stable_baselines3",
+        "documentation": {}
+    },
+    {
+        "label": "PPO",
+        "importPath": "stable_baselines3",
+        "description": "stable_baselines3",
+        "isExtraImport": true,
+        "detail": "stable_baselines3",
+        "documentation": {}
+    },
+    {
+        "label": "PPO",
+        "importPath": "stable_baselines3",
+        "description": "stable_baselines3",
+        "isExtraImport": true,
+        "detail": "stable_baselines3",
+        "documentation": {}
+    },
+    {
+        "label": "SpirobEnv",
+        "importPath": "spirob_env",
+        "description": "spirob_env",
+        "isExtraImport": true,
+        "detail": "spirob_env",
+        "documentation": {}
+    },
+    {
+        "label": "SpirobEnv",
+        "importPath": "spirob_env",
+        "description": "spirob_env",
+        "isExtraImport": true,
+        "detail": "spirob_env",
+        "documentation": {}
+    },
+    {
+        "label": "SpirobEnv",
+        "importPath": "spirob_env",
+        "description": "spirob_env",
+        "isExtraImport": true,
+        "detail": "spirob_env",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "glob",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "glob",
+        "description": "glob",
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "DummyVecEnv",
+        "importPath": "stable_baselines3.common.vec_env",
+        "description": "stable_baselines3.common.vec_env",
+        "isExtraImport": true,
+        "detail": "stable_baselines3.common.vec_env",
+        "documentation": {}
+    },
+    {
+        "label": "SpirobInteractive",
+        "kind": 6,
+        "importPath": "points",
+        "description": "points",
+        "peekOfCode": "class SpirobInteractive:\n    def __init__(self, xml_path):\n        # Load model\n        self.model = mujoco.MjModel.from_xml_path(xml_path)\n        self.data = mujoco.MjData(self.model)\n        # Site IDs\n        self.tip_id = mujoco.mj_name2id(\n            self.model, mujoco.mjtObj.mjOBJ_SITE, \"tip_site\"\n        )\n        self.target_id = mujoco.mj_name2id(",
+        "detail": "points",
+        "documentation": {}
+    },
+    {
+        "label": "XML_PATH",
+        "kind": 5,
+        "importPath": "points",
+        "description": "points",
+        "peekOfCode": "XML_PATH = \"spirob_physics_model.xml\"\nCTRL_LOW = -5.0\nCTRL_HIGH = -4.0\nclass SpirobInteractive:\n    def __init__(self, xml_path):\n        # Load model\n        self.model = mujoco.MjModel.from_xml_path(xml_path)\n        self.data = mujoco.MjData(self.model)\n        # Site IDs\n        self.tip_id = mujoco.mj_name2id(",
+        "detail": "points",
+        "documentation": {}
+    },
+    {
+        "label": "CTRL_LOW",
+        "kind": 5,
+        "importPath": "points",
+        "description": "points",
+        "peekOfCode": "CTRL_LOW = -5.0\nCTRL_HIGH = -4.0\nclass SpirobInteractive:\n    def __init__(self, xml_path):\n        # Load model\n        self.model = mujoco.MjModel.from_xml_path(xml_path)\n        self.data = mujoco.MjData(self.model)\n        # Site IDs\n        self.tip_id = mujoco.mj_name2id(\n            self.model, mujoco.mjtObj.mjOBJ_SITE, \"tip_site\"",
+        "detail": "points",
+        "documentation": {}
+    },
+    {
+        "label": "CTRL_HIGH",
+        "kind": 5,
+        "importPath": "points",
+        "description": "points",
+        "peekOfCode": "CTRL_HIGH = -4.0\nclass SpirobInteractive:\n    def __init__(self, xml_path):\n        # Load model\n        self.model = mujoco.MjModel.from_xml_path(xml_path)\n        self.data = mujoco.MjData(self.model)\n        # Site IDs\n        self.tip_id = mujoco.mj_name2id(\n            self.model, mujoco.mjtObj.mjOBJ_SITE, \"tip_site\"\n        )",
+        "detail": "points",
+        "documentation": {}
+    },
+    {
+        "label": "SpirobEnv",
+        "kind": 6,
+        "importPath": "spirob_env",
+        "description": "spirob_env",
+        "peekOfCode": "class SpirobEnv(gym.Env):\n    metadata = {\"render_modes\": []}\n    def __init__(self):\n        super().__init__()\n        # -----------------------------\n        # Load MuJoCo model\n        # -----------------------------\n        self.model = mujoco.MjModel.from_xml_path(\"spirob_physics_model.xml\")\n        self.data = mujoco.MjData(self.model)\n        self.tip_id = mujoco.mj_name2id(",
+        "detail": "spirob_env",
+        "documentation": {}
+    },
+    {
+        "label": "env",
+        "kind": 5,
+        "importPath": "test_trained",
+        "description": "test_trained",
+        "peekOfCode": "env = SpirobEnv()\nmodel = PPO.load(\"ppo_spirob\")\nobs, _ = env.reset()\nwith mujoco.viewer.launch_passive(env.model, env.data) as viewer:\n    while viewer.is_running():\n        action, _ = model.predict(obs, deterministic=True)\n        obs, reward, done, _, _ = env.step(action)\n        viewer.sync()\n        if done:\n            obs, _ = env.reset()",
+        "detail": "test_trained",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "test_trained",
+        "description": "test_trained",
+        "peekOfCode": "model = PPO.load(\"ppo_spirob\")\nobs, _ = env.reset()\nwith mujoco.viewer.launch_passive(env.model, env.data) as viewer:\n    while viewer.is_running():\n        action, _ = model.predict(obs, deterministic=True)\n        obs, reward, done, _, _ = env.step(action)\n        viewer.sync()\n        if done:\n            obs, _ = env.reset()",
+        "detail": "test_trained",
+        "documentation": {}
+    },
+    {
+        "label": "CHECKPOINT_DIR",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "CHECKPOINT_DIR = \"checkpoints\"\nos.makedirs(CHECKPOINT_DIR, exist_ok=True)\nTIMESTEPS_PER_CHUNK = 200_000\nTOTAL_CHUNKS = 20\n# -------------------------------------------------\n# FIXED TARGET LIST (YOUR TARGETS)\n# -------------------------------------------------\ntargets = np.array([\n    [-0.0631, -0.0048, 0.0406],\n    [-0.0524, -0.0000, 0.0302],",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "TIMESTEPS_PER_CHUNK",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "TIMESTEPS_PER_CHUNK = 200_000\nTOTAL_CHUNKS = 20\n# -------------------------------------------------\n# FIXED TARGET LIST (YOUR TARGETS)\n# -------------------------------------------------\ntargets = np.array([\n    [-0.0631, -0.0048, 0.0406],\n    [-0.0524, -0.0000, 0.0302],\n    [-0.0169, 0.0578, 0.0371],\n    [0.0334, -0.0578, 0.0478],",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "TOTAL_CHUNKS",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "TOTAL_CHUNKS = 20\n# -------------------------------------------------\n# FIXED TARGET LIST (YOUR TARGETS)\n# -------------------------------------------------\ntargets = np.array([\n    [-0.0631, -0.0048, 0.0406],\n    [-0.0524, -0.0000, 0.0302],\n    [-0.0169, 0.0578, 0.0371],\n    [0.0334, -0.0578, 0.0478],\n    [ 0.03202409,  0.05546736, 0.13836994],",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "targets",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "targets = np.array([\n    [-0.0631, -0.0048, 0.0406],\n    [-0.0524, -0.0000, 0.0302],\n    [-0.0169, 0.0578, 0.0371],\n    [0.0334, -0.0578, 0.0478],\n    [ 0.03202409,  0.05546736, 0.13836994],\n    [ 0.06659694,  0.02188382, 0.13462765],\n    [-0.03739809,-0.06477534, 0.05172548],\n    [ 0.03687263,-0.06386534, 0.04917982],\n    [ 0.03687263, 0.06386533, 0.04917981],",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "env",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "env = DummyVecEnv([lambda: SpirobEnv()])\n# -------------------------------------------------\n# LOAD CHECKPOINT IF EXISTS\n# -------------------------------------------------\nmodels = sorted(glob.glob(f\"{CHECKPOINT_DIR}/spirob_*.zip\"))\nstart_chunk = 0\nif len(models) > 0:\n    latest = models[-1]\n    print(\"Loading:\", latest)\n    model = PPO.load(latest, env=env)",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "models = sorted(glob.glob(f\"{CHECKPOINT_DIR}/spirob_*.zip\"))\nstart_chunk = 0\nif len(models) > 0:\n    latest = models[-1]\n    print(\"Loading:\", latest)\n    model = PPO.load(latest, env=env)\n    m = re.search(r\"spirob_(\\d+)\", latest)\n    if m:\n        start_chunk = int(m.group(1)) + 1\nelse:",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "start_chunk",
+        "kind": 5,
+        "importPath": "train",
+        "description": "train",
+        "peekOfCode": "start_chunk = 0\nif len(models) > 0:\n    latest = models[-1]\n    print(\"Loading:\", latest)\n    model = PPO.load(latest, env=env)\n    m = re.search(r\"spirob_(\\d+)\", latest)\n    if m:\n        start_chunk = int(m.group(1)) + 1\nelse:\n    print(\"Starting new training\")",
+        "detail": "train",
+        "documentation": {}
+    },
+    {
+        "label": "env",
+        "kind": 5,
+        "importPath": "watch",
+        "description": "watch",
+        "peekOfCode": "env = SpirobEnv()\nobs, _ = env.reset()\nwith mujoco.viewer.launch_passive(env.model, env.data) as viewer:\n    while viewer.is_running():\n        action, _ = model.predict(obs, deterministic=True)\n        obs, reward, done, _, info = env.step(action)\n        print(f\"dist: {info['dist']:.4f}\")\n        viewer.sync()\n        if done:\n            obs, _ = env.reset()",
+        "detail": "watch",
+        "documentation": {}
+    }
+]
